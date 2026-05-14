@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="popup-container">
+        <div class="popup-header">
+            <div class="popup-title">LOZZA HUMAN</div>
+            <div class="popup-subtitle">HUMAN STYLE CHESS ASSISTANT</div>
+        </div>
+
+        <div class="popup-status">
+            <span class="popup-dot" id="statusDot"></span>
+            <span class="popup-status-text" id="statusText">Lozza Engine Ready</span>
+        </div>
+
+        <div class="popup-info">
+            <div class="popup-row">
+                <span class="popup-label">ENGINE</span>
+                <span class="popup-value">LOZZA NNUE</span>
+            </div>
+            <div class="popup-row">
+                <span class="popup-label">CURRENT MODE</span>
+                <span class="popup-value" id="currentMode">MEDIUM</span>
+            </div>
+            <div class="popup-row">
+                <span class="popup-label">HUMAN FACTOR</span>
+                <span class="popup-value" id="currentHuman">50%</span>
+            </div>
+            <div class="popup-row">
+                <span class="popup-label">VERSION</span>
+                <span class="popup-value popup-free">v2.9</span>
+            </div>
+        </div>
+
+        <div class="popup-tip">Open chess.com to use the overlay widget</div>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
